@@ -1,0 +1,24 @@
+[
+    {
+      "id": "start-of-something-new",
+      "day_number": 1,
+      "metadata": {
+        "titles": { "en_US": "Start of Something New" },
+        "movies": { "en_US": "High School Musical" },
+        "release_year": 2006
+      },
+      "search_aliases": ["start of something new", "start something new"],
+      "gameplay": {
+        "text_clues": ["Duet", "East High"],
+        "audio_source": {
+          "url": "/audio/melodies/start-of-something-new.mp3",
+          "is_local": true,
+          "clues": [
+            { "attempt": 1, "start_time": 0, "end_time": 3 },
+            { "attempt": 2, "start_time": 0, "end_time": 4.5 },
+            { "attempt": 3, "start_time": 0, "end_time": 6 }
+          ]
+        }
+      }
+    }
+  ]

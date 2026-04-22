@@ -1,0 +1,21 @@
+{
+    "scope": "hsm",
+    "movies": [
+      {
+        "title": "High School Musical",
+        "year": 2006,
+        "characters": [
+          {
+            "nombre": "Troy Bolton",
+            "pelicula": "High School Musical",
+            "rol": "Protagonista",
+            "especie": "Humano",
+            "poderes": "No",
+            "año": 2006,
+            "género": "Masculino",
+            "emojis": ["🏀", "🎤", "🎶", "❤️", "🏫"]
+          }
+        ]
+      }
+    ]
+  }

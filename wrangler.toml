@@ -1,0 +1,8 @@
+name = "hsmdle"
+compatibility_date = "2023-11-20"
+pages_build_output_dir = "dist"
+
+[[kv_namespaces]]
+binding = "RANKINGS"
+id = "REPLACE_WITH_HSMDLE_PRODUCTION_KV_NAMESPACE_ID"
+preview_id = "REPLACE_WITH_HSMDLE_PREVIEW_KV_NAMESPACE_ID"
