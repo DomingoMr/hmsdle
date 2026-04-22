@@ -1,21 +1,765 @@
 {
-    "scope": "hsm",
-    "movies": [
-      {
-        "title": "High School Musical",
-        "year": 2006,
-        "characters": [
-          {
-            "nombre": "Troy Bolton",
-            "pelicula": "High School Musical",
-            "rol": "Protagonista",
-            "especie": "Humano",
-            "poderes": "No",
-            "año": 2006,
-            "género": "Masculino",
-            "emojis": ["🏀", "🎤", "🎶", "❤️", "🏫"]
-          }
-        ]
-      }
-    ]
-  }
+  "scope": {
+    "franchise": "Disney Channel",
+    "included": "High School Musical Trilogy",
+    "excluded": [
+      "Sharpay's Fabulous Adventure",
+      "High School Musical: The Musical: The Series",
+      "Extras sin nombre",
+      "Entidades grupales duplicadas (por ejemplo, The Sharpettes)"
+    ],
+    "note": "Dataset actualizado para juego tipo Wordle/Loldle. Incluye la modalidad de emojis y atributos adaptados a High School Musical."
+  },
+  "movies": [
+    {
+      "title": "High School Musical",
+      "characters": [
+        {
+          "nombre": "Troy Bolton",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Protagonista",
+          "estatus": "Estudiante",
+          "especialidad": "Baloncesto y canto",
+          "género": "Masculino",
+          "color_pelo": "Castaño",
+          "altura": "Alta",
+          "equipo": "Wildcats / Drama Club",
+          "ocupacion": "Estudiante, capitán de baloncesto",
+          "emojis": [
+            "🏀",
+            "🎤",
+            "🐯",
+            "🧑‍🎓",
+            "❤️"
+          ]
+        },
+        {
+          "nombre": "Gabriella Montez",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Protagonista",
+          "estatus": "Estudiante",
+          "especialidad": "Ciencias y canto",
+          "género": "Femenino",
+          "color_pelo": "Castaño oscuro",
+          "altura": "Media",
+          "equipo": "Decatlón / Drama Club",
+          "ocupacion": "Estudiante brillante",
+          "emojis": [
+            "📚",
+            "🎤",
+            "🧪",
+            "🧑‍🎓",
+            "❤️"
+          ]
+        },
+        {
+          "nombre": "Sharpay Evans",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Villano",
+          "estatus": "Estudiante",
+          "especialidad": "Canto y actuación",
+          "género": "Femenino",
+          "color_pelo": "Rubio",
+          "altura": "Media",
+          "equipo": "Drama Club / Lava Springs",
+          "ocupacion": "Estudiante, estrella del teatro musical",
+          "emojis": [
+            "💖",
+            "🎭",
+            "✨",
+            "🎤",
+            "🐶"
+          ]
+        },
+        {
+          "nombre": "Ryan Evans",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Baile y coreografía",
+          "género": "Masculino",
+          "color_pelo": "Rubio",
+          "altura": "Alta",
+          "equipo": "Drama Club / Béisbol",
+          "ocupacion": "Estudiante, bailarín y coreógrafo",
+          "emojis": [
+            "🎩",
+            "🎭",
+            "🕺",
+            "🎤",
+            "👯"
+          ]
+        },
+        {
+          "nombre": "Chad Danforth",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Baloncesto",
+          "género": "Masculino",
+          "color_pelo": "Negro",
+          "altura": "Alta",
+          "equipo": "Wildcats",
+          "ocupacion": "Estudiante, jugador de baloncesto",
+          "emojis": [
+            "🏀",
+            "🐯",
+            "🧢",
+            "🤝",
+            "🌱"
+          ]
+        },
+        {
+          "nombre": "Taylor McKessie",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Ciencias y liderazgo",
+          "género": "Femenino",
+          "color_pelo": "Negro",
+          "altura": "Media",
+          "equipo": "Decatlón",
+          "ocupacion": "Estudiante, líder académica",
+          "emojis": [
+            "🧪",
+            "📐",
+            "🧠",
+            "📚",
+            "👑"
+          ]
+        },
+        {
+          "nombre": "Kelsi Nielsen",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Composición y piano",
+          "género": "Femenino",
+          "color_pelo": "Rubio oscuro",
+          "altura": "Baja",
+          "equipo": "Drama Club / Música",
+          "ocupacion": "Estudiante, compositora y pianista",
+          "emojis": [
+            "🎹",
+            "🎼",
+            "📝",
+            "🎭",
+            "🎶"
+          ]
+        },
+        {
+          "nombre": "Zeke Baylor",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Baloncesto y cocina",
+          "género": "Masculino",
+          "color_pelo": "Negro",
+          "altura": "Alta",
+          "equipo": "Wildcats",
+          "ocupacion": "Estudiante, jugador de baloncesto y cocinero aficionado",
+          "emojis": [
+            "🏀",
+            "🧁",
+            "🍪",
+            "🐯",
+            "💘"
+          ]
+        },
+        {
+          "nombre": "Jason Cross",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Baloncesto",
+          "género": "Masculino",
+          "color_pelo": "Castaño claro",
+          "altura": "Alta",
+          "equipo": "Wildcats",
+          "ocupacion": "Estudiante, jugador de baloncesto",
+          "emojis": [
+            "🏀",
+            "🐯",
+            "🧼",
+            "🤔",
+            "🕺"
+          ]
+        },
+        {
+          "nombre": "Martha Cox",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Baile",
+          "género": "Femenino",
+          "color_pelo": "Castaño",
+          "altura": "Baja",
+          "equipo": "Decatlón / Cheerleaders",
+          "ocupacion": "Estudiante",
+          "emojis": [
+            "📚",
+            "🕺",
+            "📣",
+            "🍽️",
+            "🎓"
+          ]
+        },
+        {
+          "nombre": "Ms. Darbus",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Profesorado",
+          "especialidad": "Teatro musical",
+          "género": "Femenino",
+          "color_pelo": "Pelirrojo",
+          "altura": "Media",
+          "equipo": "Profesorado / Drama Club",
+          "ocupacion": "Profesora de teatro",
+          "emojis": [
+            "🎭",
+            "📣",
+            "🎹",
+            "🏫",
+            "🎓"
+          ]
+        },
+        {
+          "nombre": "Jack Bolton",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Profesorado",
+          "especialidad": "Entrenamiento deportivo",
+          "género": "Masculino",
+          "color_pelo": "Castaño",
+          "altura": "Alta",
+          "equipo": "Profesorado / Wildcats",
+          "ocupacion": "Entrenador de baloncesto",
+          "emojis": [
+            "🏀",
+            "🧑‍🏫",
+            "🐯",
+            "📋",
+            "👨‍👦"
+          ]
+        },
+        {
+          "nombre": "Lucille Bolton",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Familiar",
+          "especialidad": "Apoyo familiar",
+          "género": "Femenino",
+          "color_pelo": "Rubio",
+          "altura": "Media",
+          "equipo": "Familia Bolton",
+          "ocupacion": "Madre de Troy",
+          "emojis": [
+            "👩",
+            "🏠",
+            "👨‍👩‍👦",
+            "💙",
+            "🎓"
+          ]
+        },
+        {
+          "nombre": "Lisa Montez",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Familiar",
+          "especialidad": "Apoyo familiar",
+          "género": "Femenino",
+          "color_pelo": "Castaño oscuro",
+          "altura": "Media",
+          "equipo": "Familia Montez",
+          "ocupacion": "Madre de Gabriella",
+          "emojis": [
+            "👩",
+            "🚗",
+            "📚",
+            "👩‍👧",
+            "🌵"
+          ]
+        },
+        {
+          "nombre": "Dave Matsui",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Dirección escolar",
+          "especialidad": "Gestión escolar",
+          "género": "Masculino",
+          "color_pelo": "Negro",
+          "altura": "Media",
+          "equipo": "Dirección de East High",
+          "ocupacion": "Director del instituto",
+          "emojis": [
+            "🏫",
+            "📋",
+            "👔",
+            "🎓",
+            "🏀"
+          ]
+        },
+        {
+          "nombre": "Haley Michaels",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical"
+          ],
+          "rol": "Secundario",
+          "estatus": "Profesorado",
+          "especialidad": "Química",
+          "género": "Femenino",
+          "color_pelo": "Castaño oscuro",
+          "altura": "Media",
+          "equipo": "Profesorado",
+          "ocupacion": "Profesora de química",
+          "emojis": [
+            "🧪",
+            "🧫",
+            "🏫",
+            "👩‍🏫",
+            "🤰"
+          ]
+        },
+        {
+          "nombre": "Alan",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical"
+          ],
+          "rol": "Cameo",
+          "estatus": "Estudiante",
+          "especialidad": "Teatro musical",
+          "género": "Masculino",
+          "color_pelo": "Desconocido",
+          "altura": "Media",
+          "equipo": "Drama Club",
+          "ocupacion": "Estudiante",
+          "emojis": [
+            "🎭",
+            "🎤",
+            "🏫",
+            "📝",
+            "👦"
+          ]
+        },
+        {
+          "nombre": "Cyndra",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical"
+          ],
+          "rol": "Cameo",
+          "estatus": "Estudiante",
+          "especialidad": "Teatro musical",
+          "género": "Femenino",
+          "color_pelo": "Desconocido",
+          "altura": "Media",
+          "equipo": "Drama Club",
+          "ocupacion": "Estudiante",
+          "emojis": [
+            "🎭",
+            "🎤",
+            "🏫",
+            "✨",
+            "👧"
+          ]
+        },
+        {
+          "nombre": "Susan",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical"
+          ],
+          "rol": "Cameo",
+          "estatus": "Estudiante",
+          "especialidad": "Teatro musical",
+          "género": "Femenino",
+          "color_pelo": "Desconocido",
+          "altura": "Media",
+          "equipo": "Drama Club",
+          "ocupacion": "Estudiante",
+          "emojis": [
+            "🎭",
+            "🎤",
+            "🏫",
+            "🌟",
+            "👧"
+          ]
+        },
+        {
+          "nombre": "The Incredible Mr. Schain",
+          "pelicula": "High School Musical",
+          "peliculas": [
+            "High School Musical"
+          ],
+          "rol": "Cameo",
+          "estatus": "Personaje de la obra",
+          "especialidad": "Comedia escénica",
+          "género": "Masculino",
+          "color_pelo": "Desconocido",
+          "altura": "Desconocida",
+          "equipo": "Twinkle Towne",
+          "ocupacion": "Personaje ficticio de la obra escolar",
+          "emojis": [
+            "🎭",
+            "🎩",
+            "✨",
+            "📜",
+            "❓"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "High School Musical 2",
+      "characters": [
+        {
+          "nombre": "Vance Evans",
+          "pelicula": "High School Musical 2",
+          "peliculas": [
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Propietario del club",
+          "especialidad": "Gestión empresarial",
+          "género": "Masculino",
+          "color_pelo": "Canoso",
+          "altura": "Alta",
+          "equipo": "Familia Evans / Lava Springs",
+          "ocupacion": "Empresario, dueño de Lava Springs",
+          "emojis": [
+            "⛳",
+            "💼",
+            "🏨",
+            "👨‍👧‍👦",
+            "💰"
+          ]
+        },
+        {
+          "nombre": "Darby Evans",
+          "pelicula": "High School Musical 2",
+          "peliculas": [
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Propietaria del club",
+          "especialidad": "Hospitalidad y gestión",
+          "género": "Femenino",
+          "color_pelo": "Rubio",
+          "altura": "Media",
+          "equipo": "Familia Evans / Lava Springs",
+          "ocupacion": "Propietaria de Lava Springs",
+          "emojis": [
+            "⛳",
+            "🧘‍♀️",
+            "💎",
+            "🏨",
+            "👩‍👧‍👦"
+          ]
+        },
+        {
+          "nombre": "Thomas Fulton",
+          "pelicula": "High School Musical 2",
+          "peliculas": [
+            "High School Musical 2"
+          ],
+          "rol": "Secundario",
+          "estatus": "Personal de Lava Springs",
+          "especialidad": "Organización y servicio",
+          "género": "Masculino",
+          "color_pelo": "Castaño claro",
+          "altura": "Media",
+          "equipo": "Lava Springs",
+          "ocupacion": "Gerente del club",
+          "emojis": [
+            "🏨",
+            "📋",
+            "🤵",
+            "⛳",
+            "😓"
+          ]
+        },
+        {
+          "nombre": "Boi",
+          "pelicula": "High School Musical 2",
+          "peliculas": [
+            "High School Musical 2",
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Mascota",
+          "especialidad": "Compañía",
+          "género": "Masculino",
+          "color_pelo": "Blanco y marrón",
+          "altura": "Muy baja",
+          "equipo": "Familia Evans",
+          "ocupacion": "Mascota de Sharpay",
+          "emojis": [
+            "🐶",
+            "💖",
+            "👜",
+            "✨",
+            "🏨"
+          ]
+        },
+        {
+          "nombre": "Jackie",
+          "pelicula": "High School Musical 2",
+          "peliculas": [
+            "High School Musical 2"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Coros y baile",
+          "género": "Femenino",
+          "color_pelo": "Negro",
+          "altura": "Media",
+          "equipo": "Sharpettes",
+          "ocupacion": "Amiga y corista de Sharpay",
+          "emojis": [
+            "🎤",
+            "💖",
+            "💃",
+            "✨",
+            "👯‍♀️"
+          ]
+        },
+        {
+          "nombre": "Lea",
+          "pelicula": "High School Musical 2",
+          "peliculas": [
+            "High School Musical 2"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Coros y baile",
+          "género": "Femenino",
+          "color_pelo": "Pelirrojo",
+          "altura": "Media",
+          "equipo": "Sharpettes",
+          "ocupacion": "Amiga y corista de Sharpay",
+          "emojis": [
+            "🎤",
+            "💖",
+            "💃",
+            "👠",
+            "👯‍♀️"
+          ]
+        },
+        {
+          "nombre": "Emma",
+          "pelicula": "High School Musical 2",
+          "peliculas": [
+            "High School Musical 2"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Coros y baile",
+          "género": "Femenino",
+          "color_pelo": "Rubio",
+          "altura": "Media",
+          "equipo": "Sharpettes",
+          "ocupacion": "Amiga y corista de Sharpay",
+          "emojis": [
+            "🎤",
+            "💖",
+            "💃",
+            "✨",
+            "👯‍♀️"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "High School Musical 3: Senior Year",
+      "characters": [
+        {
+          "nombre": "Tiara Gold",
+          "pelicula": "High School Musical 3: Senior Year",
+          "peliculas": [
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Villano",
+          "estatus": "Estudiante",
+          "especialidad": "Interpretación",
+          "género": "Femenino",
+          "color_pelo": "Rubio sucio",
+          "altura": "Media",
+          "equipo": "Drama Club",
+          "ocupacion": "Estudiante de intercambio y aspirante a estrella",
+          "emojis": [
+            "🎭",
+            "🎤",
+            "👑",
+            "🇬🇧",
+            "✨"
+          ]
+        },
+        {
+          "nombre": "Jimmie Zara",
+          "pelicula": "High School Musical 3: Senior Year",
+          "peliculas": [
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Baloncesto",
+          "género": "Masculino",
+          "color_pelo": "Castaño oscuro",
+          "altura": "Alta",
+          "equipo": "Wildcats",
+          "ocupacion": "Estudiante y jugador de baloncesto",
+          "emojis": [
+            "🏀",
+            "🚀",
+            "🐯",
+            "🧑‍🎓",
+            "😎"
+          ]
+        },
+        {
+          "nombre": "Donnie Dion",
+          "pelicula": "High School Musical 3: Senior Year",
+          "peliculas": [
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Estudiante",
+          "especialidad": "Apoyo deportivo",
+          "género": "Masculino",
+          "color_pelo": "Negro",
+          "altura": "Media",
+          "equipo": "Wildcats",
+          "ocupacion": "Estudiante y ball boy",
+          "emojis": [
+            "🏀",
+            "🐯",
+            "📣",
+            "🤝",
+            "😄"
+          ]
+        },
+        {
+          "nombre": "Charlie Danforth",
+          "pelicula": "High School Musical 3: Senior Year",
+          "peliculas": [
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Familiar",
+          "especialidad": "Apoyo familiar",
+          "género": "Masculino",
+          "color_pelo": "Desconocido",
+          "altura": "Alta",
+          "equipo": "Familia Danforth",
+          "ocupacion": "Padre de Chad",
+          "emojis": [
+            "👨",
+            "🏠",
+            "🏀",
+            "👨‍👦",
+            "🤝"
+          ]
+        },
+        {
+          "nombre": "Mrs. Danforth",
+          "pelicula": "High School Musical 3: Senior Year",
+          "peliculas": [
+            "High School Musical 3: Senior Year"
+          ],
+          "rol": "Secundario",
+          "estatus": "Familiar",
+          "especialidad": "Apoyo familiar",
+          "género": "Femenino",
+          "color_pelo": "Desconocido",
+          "altura": "Media",
+          "equipo": "Familia Danforth",
+          "ocupacion": "Madre de Chad",
+          "emojis": [
+            "👩",
+            "🏠",
+            "🏀",
+            "👨‍👩‍👦",
+            "💛"
+          ]
+        }
+      ]
+    }
+  ]
+}

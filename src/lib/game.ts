@@ -72,15 +72,31 @@ function stateForMatch(isExact: boolean): TileState {
   return isExact ? 'exact' : 'miss';
 }
 
-function yearState(guess: number, secret: number): TileState {
+const heightOrder: Record<string, number> = {
+  'Muy baja': 0,
+  'Baja': 1,
+  'Media': 2,
+  'Alta': 3,
+  'Desconocida': 4,
+};
+
+function heightState(guess: string, secret: string): TileState {
   if (guess === secret) return 'exact';
-  if (Math.abs(guess - secret) <= 5) return 'near';
+  const g = heightOrder[guess];
+  const s = heightOrder[secret];
+  if (g !== undefined && s !== undefined && Math.abs(g - s) === 1) return 'near';
   return 'miss';
 }
 
-function yearHint(guess: number, secret: number) {
-  if (guess === secret) return 'Exact';
-  return guess < secret ? 'Later ↑' : 'Earlier ↓';
+function movieSpanState(guess: string[], secret: string[]): TileState {
+  if (guess.length === secret.length) return 'exact';
+  if (Math.abs(guess.length - secret.length) === 1) return 'near';
+  return 'miss';
+}
+
+function movieSpanHint(guess: string[], secret: string[]) {
+  if (guess.length === secret.length) return 'Exact';
+  return guess.length < secret.length ? 'More movies ↑' : 'Fewer movies ↓';
 }
 
 export function getDailyCard(lorcanaPool: Record<string, any[]>): { characterName: string; card: any } {
@@ -123,29 +139,35 @@ export function createTileComparisons(guess: DisneyCharacter, secret: DisneyChar
       state: stateForMatch(guess.role === secret.role),
     },
     {
+      key: 'status',
+      label: 'Status',
+      value: guess.status,
+      state: stateForMatch(guess.status === secret.status),
+    },
+    {
       key: 'gender',
       label: 'Gender',
       value: guess.gender,
       state: stateForMatch(guess.gender === secret.gender),
     },
     {
-      key: 'species',
-      label: 'Species',
-      value: guess.species,
-      state: stateForMatch(guess.species === secret.species),
+      key: 'team',
+      label: 'Team',
+      value: guess.team,
+      state: stateForMatch(guess.team === secret.team),
     },
     {
-      key: 'magic',
-      label: 'Magic',
-      value: guess.powers ? 'Magic' : 'No magic',
-      state: stateForMatch(guess.powers === secret.powers),
+      key: 'height',
+      label: 'Height',
+      value: guess.height,
+      state: heightState(guess.height, secret.height),
     },
     {
-      key: 'year',
-      label: 'Year',
-      value: String(guess.year),
-      state: yearState(guess.year, secret.year),
-      hint: yearHint(guess.year, secret.year),
+      key: 'movieSpan',
+      label: 'Movies',
+      value: String(guess.movies.length),
+      state: movieSpanState(guess.movies, secret.movies),
+      hint: movieSpanHint(guess.movies, secret.movies),
     },
   ];
 }

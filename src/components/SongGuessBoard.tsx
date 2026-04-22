@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import type { DisneyMelody } from '../types';
 
-type SongTileState = 'exact' | 'near' | 'miss';
+type SongTileState = 'exact' | 'miss';
 
 type SongTile = {
   key: string;
@@ -11,20 +11,14 @@ type SongTile = {
   hint?: string;
 };
 
-function yearState(guess: number, secret: number): SongTileState {
-  if (guess === secret) return 'exact';
-  if (Math.abs(guess - secret) <= 5) return 'near';
-  return 'miss';
-}
-
-function yearHint(guess: number, secret: number) {
-  if (guess === secret) return 'Exact';
-  return guess < secret ? 'Later ↑' : 'Earlier ↓';
+function getEdition(title: string): string {
+  const match = title.match(/\(([^)]+)\)/);
+  return match ? match[1] : 'Original';
 }
 
 function createSongTiles(guess: DisneyMelody, secret: DisneyMelody): SongTile[] {
-  const guessYear = guess.metadata.release_year ?? 0;
-  const secretYear = secret.metadata.release_year ?? 0;
+  const guessEdition = getEdition(guess.metadata.titles.en_US);
+  const secretEdition = getEdition(secret.metadata.titles.en_US);
   return [
     {
       key: 'title',
@@ -39,11 +33,10 @@ function createSongTiles(guess: DisneyMelody, secret: DisneyMelody): SongTile[] 
       state: guess.metadata.movies.en_US === secret.metadata.movies.en_US ? 'exact' : 'miss',
     },
     {
-      key: 'year',
-      label: 'Year',
-      value: guessYear ? String(guessYear) : '?',
-      state: guessYear ? yearState(guessYear, secretYear) : 'miss',
-      hint: guessYear ? yearHint(guessYear, secretYear) : undefined,
+      key: 'edition',
+      label: 'Edition',
+      value: guessEdition,
+      state: guessEdition === secretEdition ? 'exact' : 'miss',
     },
   ];
 }
@@ -53,7 +46,7 @@ type SongGuessBoardProps = {
   secret: DisneyMelody;
 };
 
-const columns = ['Song', 'Movie', 'Year'];
+const columns = ['Song', 'Movie', 'Edition'];
 
 export function SongGuessBoard({ guesses, secret }: SongGuessBoardProps) {
   if (guesses.length === 0) return null;

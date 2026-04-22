@@ -8,7 +8,7 @@ type GuessBoardProps = {
   secret: DisneyCharacter;
 };
 
-const columns = ['Character', 'Movie', 'Role', 'Gender', 'Species', 'Magic', 'Year'];
+const columns = ['Character', 'Movie', 'Role', 'Status', 'Gender', 'Team', 'Height', 'Movies'];
 
 export function GuessBoard({ guesses, secret }: GuessBoardProps) {
   if (guesses.length === 0) return null;

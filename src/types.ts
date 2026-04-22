@@ -1,21 +1,24 @@
 export type Gender = 'Female' | 'Male' | 'Neutral';
-export type Role = 'Hero' | 'Ally' | 'Villain';
 export type TileState = 'exact' | 'near' | 'miss';
 
 export type RawCharacter = {
   nombre: string;
   pelicula: string;
+  peliculas: string[];
   rol: string;
-  especie: string;
-  poderes: 'Sí' | 'No' | string;
-  año: number;
+  estatus: string;
+  especialidad: string;
   género: string;
+  color_pelo: string;
+  altura: string;
+  equipo: string;
+  ocupacion: string;
   emojis?: string[];
 };
 
 export type RawMovie = {
   title: string;
-  year: number;
+  year?: number;
   characters: RawCharacter[];
 };
 
@@ -28,11 +31,15 @@ export type DisneyCharacter = {
   id: string;
   name: string;
   movie: string;
-  role: Role;
-  species: string;
-  powers: boolean;
-  year: number;
+  movies: string[];
+  role: string;
+  status: string;
+  specialty: string;
   gender: Gender;
+  hairColor: string;
+  height: string;
+  team: string;
+  occupation: string;
   imageFile: string;
   emojis: string[];
   silhouettePath?: string;
@@ -56,7 +63,7 @@ export interface AudioClue {
 
 export interface DisneyMelody {
   id: string;
-  day_number: number;
+  day_number?: number;
   metadata: {
     titles: { en_US: string; es_ES?: string; es_LA?: string };
     movies: { en_US: string; es_ES?: string; es_LA?: string };

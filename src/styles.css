@@ -30,6 +30,10 @@ body,
   min-height: 100%;
 }
 
+#root {
+  min-height: 100vh;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -38,6 +42,11 @@ html,
 body {
   overflow-x: hidden;
   max-width: 100vw;
+  overscroll-behavior-y: none;
+}
+
+html {
+  background: url('/fondo.png') center center / cover no-repeat fixed;
 }
 
 body {
@@ -482,9 +491,9 @@ img.character-avatar {
 .board-columns,
 .guess-row {
   width: 100%;
-  min-width: 720px;
+  min-width: 860px;
   display: grid;
-  grid-template-columns: minmax(140px, 1.45fr) repeat(6, minmax(82px, 1fr));
+  grid-template-columns: minmax(150px, 1.5fr) repeat(7, minmax(86px, 1fr));
   gap: 8px;
 }
 
@@ -2318,10 +2327,7 @@ img.character-avatar {
 body {
   color: var(--asphalt);
   font-family: 'Montserrat', system-ui, sans-serif;
-  background:
-    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.22), transparent 38%),
-    radial-gradient(circle at 80% 80%, rgba(255, 215, 0, 0.1), transparent 42%),
-    linear-gradient(130deg, rgba(204, 0, 0, 0.9), rgba(125, 0, 0, 0.95));
+  background: transparent;
 }
 
 body::before {

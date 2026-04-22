@@ -1,24 +1,992 @@
 [
-    {
-      "id": "start-of-something-new",
-      "day_number": 1,
-      "metadata": {
-        "titles": { "en_US": "Start of Something New" },
-        "movies": { "en_US": "High School Musical" },
-        "release_year": 2006
+  {
+    "id": "melody_001",
+    "metadata": {
+      "titles": {
+        "es_ES": "Start of Something New",
+        "es_LA": "Start of Something New",
+        "en_US": "Start of Something New"
       },
-      "search_aliases": ["start of something new", "start something new"],
-      "gameplay": {
-        "text_clues": ["Duet", "East High"],
-        "audio_source": {
-          "url": "/audio/melodies/start-of-something-new.mp3",
-          "is_local": true,
-          "clues": [
-            { "attempt": 1, "start_time": 0, "end_time": 3 },
-            { "attempt": 2, "start_time": 0, "end_time": 4.5 },
-            { "attempt": 3, "start_time": 0, "end_time": 6 }
-          ]
-        }
+      "movies": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      }
+    },
+    "search_aliases": [
+      "Start of Something New"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "_____ __ _________ ___",
+        "_____ of _________ New",
+        "Start of Something New"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_001.mp3",
+        "is_local": true,
+        "clues": []
       }
     }
-  ]
+  },
+  {
+    "id": "melody_002",
+    "metadata": {
+      "titles": {
+        "es_ES": "Get'cha Head in the Game",
+        "es_LA": "Get'cha Head in the Game",
+        "en_US": "Get'cha Head in the Game"
+      },
+      "movies": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      }
+    },
+    "search_aliases": [
+      "Get'cha Head in the Game"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___'___ ____ __ ___ ____",
+        "___'___ Head __ the ____",
+        "Get'cha Head in the Game"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_002.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_003",
+    "metadata": {
+      "titles": {
+        "es_ES": "What I've Been Looking For",
+        "es_LA": "What I've Been Looking For",
+        "en_US": "What I've Been Looking For"
+      },
+      "movies": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      }
+    },
+    "search_aliases": [
+      "What I've Been Looking For"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "____ _'__ ____ _______ ___",
+        "____ I've ____ Looking ___",
+        "What I've Been Looking For"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_003.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_004",
+    "metadata": {
+      "titles": {
+        "es_ES": "What I've Been Looking For (Reprise)",
+        "es_LA": "What I've Been Looking For (Reprise)",
+        "en_US": "What I've Been Looking For (Reprise)"
+      },
+      "movies": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      }
+    },
+    "search_aliases": [
+      "What I've Been Looking For (Reprise)"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "____ _'__ ____ _______ ___ (_______)",
+        "____ I've ____ Looking ___ (Reprise)",
+        "What I've Been Looking For (Reprise)"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_004.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_005",
+    "metadata": {
+      "titles": {
+        "es_ES": "Stick to the Status Quo",
+        "es_LA": "Stick to the Status Quo",
+        "en_US": "Stick to the Status Quo"
+      },
+      "movies": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      }
+    },
+    "search_aliases": [
+      "Stick to the Status Quo"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "_____ __ ___ ______ ___",
+        "_____ to ___ Status ___",
+        "Stick to the Status Quo"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_005.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_006",
+    "metadata": {
+      "titles": {
+        "es_ES": "When There Was Me and You",
+        "es_LA": "When There Was Me and You",
+        "en_US": "When There Was Me and You"
+      },
+      "movies": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      }
+    },
+    "search_aliases": [
+      "When There Was Me and You"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "____ _____ ___ __ ___ ___",
+        "____ There ___ Me ___ You",
+        "When There Was Me and You"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_006.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_007",
+    "metadata": {
+      "titles": {
+        "es_ES": "Bop to the Top",
+        "es_LA": "Bop to the Top",
+        "en_US": "Bop to the Top"
+      },
+      "movies": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      }
+    },
+    "search_aliases": [
+      "Bop to the Top"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___ __ ___ ___",
+        "___ to ___ Top",
+        "Bop to the Top"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_007.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_008",
+    "metadata": {
+      "titles": {
+        "es_ES": "Breaking Free",
+        "es_LA": "Breaking Free",
+        "en_US": "Breaking Free"
+      },
+      "movies": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      }
+    },
+    "search_aliases": [
+      "Breaking Free"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "________ ____",
+        "________ Free",
+        "Breaking Free"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_008.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_009",
+    "metadata": {
+      "titles": {
+        "es_ES": "We're All in This Together",
+        "es_LA": "We're All in This Together",
+        "en_US": "We're All in This Together"
+      },
+      "movies": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      }
+    },
+    "search_aliases": [
+      "We're All in This Together"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "__'__ ___ __ ____ ________",
+        "__'__ All __ This ________",
+        "We're All in This Together"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_009.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_010",
+    "metadata": {
+      "titles": {
+        "es_ES": "What Time Is It?",
+        "es_LA": "What Time Is It?",
+        "en_US": "What Time Is It?"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "What Time Is It?"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "____ ____ __ __?",
+        "____ Time __ It?",
+        "What Time Is It?"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_010.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_011",
+    "metadata": {
+      "titles": {
+        "es_ES": "Fabulous",
+        "es_LA": "Fabulous",
+        "en_US": "Fabulous"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "Fabulous"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "________",
+        "________",
+        "Fabulous"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_011.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_012",
+    "metadata": {
+      "titles": {
+        "es_ES": "Work This Out",
+        "es_LA": "Work This Out",
+        "en_US": "Work This Out"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "Work This Out"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "____ ____ ___",
+        "____ This ___",
+        "Work This Out"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_012.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_013",
+    "metadata": {
+      "titles": {
+        "es_ES": "You Are the Music in Me",
+        "es_LA": "You Are the Music in Me",
+        "en_US": "You Are the Music in Me"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "You Are the Music in Me"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___ ___ ___ _____ __ __",
+        "___ Are ___ Music __ Me",
+        "You Are the Music in Me"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_013.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_014",
+    "metadata": {
+      "titles": {
+        "es_ES": "I Don't Dance",
+        "es_LA": "I Don't Dance",
+        "en_US": "I Don't Dance"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "I Don't Dance"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "_ ___'_ _____",
+        "_ Don't _____",
+        "I Don't Dance"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_014.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_015",
+    "metadata": {
+      "titles": {
+        "es_ES": "You Are the Music in Me (Sharpay Version)",
+        "es_LA": "You Are the Music in Me (Sharpay Version)",
+        "en_US": "You Are the Music in Me (Sharpay Version)"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "You Are the Music in Me (Sharpay Version)"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___ ___ ___ _____ __ __ (_______ _______)",
+        "___ Are ___ Music __ Me (_______ Version)",
+        "You Are the Music in Me (Sharpay Version)"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_015.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_016",
+    "metadata": {
+      "titles": {
+        "es_ES": "Gotta Go My Own Way",
+        "es_LA": "Gotta Go My Own Way",
+        "en_US": "Gotta Go My Own Way"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "Gotta Go My Own Way"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "_____ __ __ ___ ___",
+        "_____ Go __ Own ___",
+        "Gotta Go My Own Way"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_016.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_017",
+    "metadata": {
+      "titles": {
+        "es_ES": "Bet on It",
+        "es_LA": "Bet on It",
+        "en_US": "Bet on It"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "Bet on It"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___ __ __",
+        "___ on __",
+        "Bet on It"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_017.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_018",
+    "metadata": {
+      "titles": {
+        "es_ES": "Everyday",
+        "es_LA": "Everyday",
+        "en_US": "Everyday"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "Everyday"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "________",
+        "________",
+        "Everyday"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_018.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_019",
+    "metadata": {
+      "titles": {
+        "es_ES": "All for One",
+        "es_LA": "All for One",
+        "en_US": "All for One"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "All for One"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___ ___ ___",
+        "___ for ___",
+        "All for One"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_019.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_020",
+    "metadata": {
+      "titles": {
+        "es_ES": "You Got It",
+        "es_LA": "You Got It",
+        "en_US": "You Got It"
+      },
+      "movies": {
+        "es_ES": "High School Musical 2",
+        "es_LA": "High School Musical 2",
+        "en_US": "High School Musical 2"
+      }
+    },
+    "search_aliases": [
+      "You Got It"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___ ___ __",
+        "___ Got __",
+        "You Got It"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_020.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_021",
+    "metadata": {
+      "titles": {
+        "es_ES": "Now or Never",
+        "es_LA": "Now or Never",
+        "en_US": "Now or Never"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "Now or Never"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___ __ _____",
+        "___ or _____",
+        "Now or Never"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_021.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_022",
+    "metadata": {
+      "titles": {
+        "es_ES": "Right Here, Right Now",
+        "es_LA": "Right Here, Right Now",
+        "en_US": "Right Here, Right Now"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "Right Here, Right Now"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "_____ ____, _____ ___",
+        "_____ Here, _____ Now",
+        "Right Here, Right Now"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_022.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_023",
+    "metadata": {
+      "titles": {
+        "es_ES": "I Want It All",
+        "es_LA": "I Want It All",
+        "en_US": "I Want It All"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "I Want It All"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "_ ____ __ ___",
+        "_ Want __ All",
+        "I Want It All"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_023.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_024",
+    "metadata": {
+      "titles": {
+        "es_ES": "Can I Have This Dance",
+        "es_LA": "Can I Have This Dance",
+        "en_US": "Can I Have This Dance"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "Can I Have This Dance"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___ _ ____ ____ _____",
+        "___ I ____ This _____",
+        "Can I Have This Dance"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_024.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_025",
+    "metadata": {
+      "titles": {
+        "es_ES": "A Night to Remember",
+        "es_LA": "A Night to Remember",
+        "en_US": "A Night to Remember"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "A Night to Remember"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "_ _____ __ ________",
+        "_ Night __ Remember",
+        "A Night to Remember"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_025.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_026",
+    "metadata": {
+      "titles": {
+        "es_ES": "Just Wanna Be with You",
+        "es_LA": "Just Wanna Be with You",
+        "en_US": "Just Wanna Be with You"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "Just Wanna Be with You"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "____ _____ __ ____ ___",
+        "____ Wanna __ with ___",
+        "Just Wanna Be with You"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_026.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_027",
+    "metadata": {
+      "titles": {
+        "es_ES": "The Boys Are Back",
+        "es_LA": "The Boys Are Back",
+        "en_US": "The Boys Are Back"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "The Boys Are Back"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "___ ____ ___ ____",
+        "___ Boys ___ Back",
+        "The Boys Are Back"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_027.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_028",
+    "metadata": {
+      "titles": {
+        "es_ES": "Walk Away",
+        "es_LA": "Walk Away",
+        "en_US": "Walk Away"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "Walk Away"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "____ ____",
+        "____ Away",
+        "Walk Away"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_028.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_029",
+    "metadata": {
+      "titles": {
+        "es_ES": "Scream",
+        "es_LA": "Scream",
+        "en_US": "Scream"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "Scream"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "______",
+        "______",
+        "Scream"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_029.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_030",
+    "metadata": {
+      "titles": {
+        "es_ES": "Senior Year Spring Musical",
+        "es_LA": "Senior Year Spring Musical",
+        "en_US": "Senior Year Spring Musical"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "Senior Year Spring Musical"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "______ ____ ______ _______",
+        "______ Year ______ Musical",
+        "Senior Year Spring Musical"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_030.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_031",
+    "metadata": {
+      "titles": {
+        "es_ES": "We're All in This Together (Graduation Mix)",
+        "es_LA": "We're All in This Together (Graduation Mix)",
+        "en_US": "We're All in This Together (Graduation Mix)"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "We're All in This Together (Graduation Mix)"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "__'__ ___ __ ____ ________ (__________ ___)",
+        "__'__ All __ This ________ (Graduation ___)",
+        "We're All in This Together (Graduation Mix)"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_031.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_032",
+    "metadata": {
+      "titles": {
+        "es_ES": "High School Musical",
+        "es_LA": "High School Musical",
+        "en_US": "High School Musical"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "High School Musical"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "____ ______ _______",
+        "____ School _______",
+        "High School Musical"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_032.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  },
+  {
+    "id": "melody_033",
+    "metadata": {
+      "titles": {
+        "es_ES": "Just Getting Started",
+        "es_LA": "Just Getting Started",
+        "en_US": "Just Getting Started"
+      },
+      "movies": {
+        "es_ES": "High School Musical 3: Senior Year",
+        "es_LA": "High School Musical 3: Senior Year",
+        "en_US": "High School Musical 3: Senior Year"
+      }
+    },
+    "search_aliases": [
+      "Just Getting Started"
+    ],
+    "gameplay": {
+      "text_clues": [
+        "____ _______ _______",
+        "____ Getting _______",
+        "Just Getting Started"
+      ],
+      "audio_source": {
+        "url": "/public/audio/melody_033.mp3",
+        "is_local": true,
+        "clues": []
+      }
+    }
+  }
+]
