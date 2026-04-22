@@ -104,19 +104,25 @@ img.home-logo {
   padding: 40px 0 56px;
   display: grid;
   justify-items: center;
-  gap: 24px;
+  gap: 8px;
 }
 
 .game-topbar {
   width: min(980px, 100%);
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: start;
+  grid-template-columns: auto minmax(520px, 760px) auto;
+  justify-content: center;
+  align-items: center;
+  column-gap: 16px;
 }
 
 .game-title-wrap {
   grid-column: 2;
   text-align: center;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: -8px;
 }
 
 .game-mode {
@@ -133,16 +139,22 @@ img.home-logo {
   margin: 0;
   display: flex;
   justify-content: center;
+  align-items: center;
+  width: 100%;
+  overflow: hidden;
   line-height: 0;
   font-family: 'Fredoka', sans-serif;
 }
 
 .game-logo {
-  width: 1000px;
-  max-width: 90vw;
+  width: 100%;
+  max-width: none;
   height: auto;
-  margin: -20% -120px;
-  margin-bottom: -35%;
+  margin: 0;
+  margin-bottom: -20%;
+  margin-left: 5%;
+  transform: scale(1.22);
+  transform-origin: center center;
   background-color: transparent;
   pointer-events: none;
   filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.4));
