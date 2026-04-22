@@ -11,15 +11,15 @@ type GuessBoardProps = {
 const columns = ['Character', 'Movie', 'Role', 'Gender', 'Species', 'Magic', 'Year'];
 
 export function GuessBoard({ guesses, secret }: GuessBoardProps) {
+  if (guesses.length === 0) return null;
+
   return (
     <section className="board-wrap" aria-live="polite">
-      {guesses.length > 0 && (
-        <div className="board-columns" aria-hidden="true">
-          {columns.map((label) => (
-            <span key={label}>{label}</span>
-          ))}
-        </div>
-      )}
+      <div className="board-columns" aria-hidden="true">
+        {columns.map((label) => (
+          <span key={label}>{label}</span>
+        ))}
+      </div>
 
       <AnimatePresence initial={false}>
         {[...guesses].reverse().map((guess, guessIndex) => {

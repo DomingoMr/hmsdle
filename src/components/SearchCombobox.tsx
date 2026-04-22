@@ -19,7 +19,6 @@ export function SearchCombobox({ characters, guessedIds, onGuess, onOpenChange, 
   const setOpenWithCallback = (value: boolean) => {
     setOpen(value);
   };
-  const [searchBy, setSearchBy] = useState<'character' | 'movie'>('character');
   const containerRef = useRef<HTMLDivElement | null>(null);
 
   const suggestions = useMemo(() => {
@@ -31,15 +30,9 @@ export function SearchCombobox({ characters, guessedIds, onGuess, onOpenChange, 
     }
 
     return pool
-      .filter((character) => {
-        if (searchBy === 'character') {
-          return character.name.toLowerCase().startsWith(normalized);
-        } else {
-          return character.movie.toLowerCase().includes(normalized);
-        }
-      })
+      .filter((character) => character.name.toLowerCase().startsWith(normalized))
       .slice(0, 24);
-  }, [characters, guessedIds, query, searchBy]);
+  }, [characters, guessedIds, query]);
 
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
@@ -73,9 +66,9 @@ export function SearchCombobox({ characters, guessedIds, onGuess, onOpenChange, 
     <div className="search-box" ref={containerRef}>
       <div className="search-box__field">
         <input
-          aria-label={searchBy === 'character' ? "Search a character" : "Search a movie"}
+          aria-label="Search a character"
           className="search-box__input"
-          placeholder={searchBy === 'character' ? "Search a character" : "Search a movie"}
+          placeholder="Search a character"
           value={query}
           autoComplete="off"
           disabled={disabled}
@@ -117,24 +110,6 @@ export function SearchCombobox({ characters, guessedIds, onGuess, onOpenChange, 
         >
           ➜
         </button>
-      </div>
-
-      <div className="search-mode-wrap">
-        <label className="search-mode-toggle">
-          <span className="search-mode-label">Search by Movie</span>
-          <div className="switch">
-            <input 
-              type="checkbox" 
-              checked={searchBy === 'movie'}
-              onChange={(e) => {
-                setSearchBy(e.target.checked ? 'movie' : 'character');
-                setQuery('');
-                setOpenWithCallback(false);
-              }} 
-            />
-            <span className="slider round"></span>
-          </div>
-        </label>
       </div>
 
       <AnimatePresence>

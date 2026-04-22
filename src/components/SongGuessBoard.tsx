@@ -56,15 +56,15 @@ type SongGuessBoardProps = {
 const columns = ['Song', 'Movie', 'Year'];
 
 export function SongGuessBoard({ guesses, secret }: SongGuessBoardProps) {
+  if (guesses.length === 0) return null;
+
   return (
     <section className="board-wrap song-board-wrap" aria-live="polite">
-      {guesses.length > 0 && (
-        <div className="board-columns song-board-columns" aria-hidden="true">
-          {columns.map((label) => (
-            <span key={label}>{label}</span>
-          ))}
-        </div>
-      )}
+      <div className="board-columns song-board-columns" aria-hidden="true">
+        {columns.map((label) => (
+          <span key={label}>{label}</span>
+        ))}
+      </div>
 
       <AnimatePresence initial={false}>
         {[...guesses].reverse().map((guess, guessIndex) => {
