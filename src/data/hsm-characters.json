@@ -459,28 +459,6 @@
             "🌟",
             "👧"
           ]
-        },
-        {
-          "nombre": "The Incredible Mr. Schain",
-          "pelicula": "High School Musical",
-          "peliculas": [
-            "High School Musical"
-          ],
-          "rol": "Cameo",
-          "estatus": "Personaje de la obra",
-          "especialidad": "Comedia escénica",
-          "género": "Masculino",
-          "color_pelo": "Desconocido",
-          "altura": "Desconocida",
-          "equipo": "Twinkle Towne",
-          "ocupacion": "Personaje ficticio de la obra escolar",
-          "emojis": [
-            "🎭",
-            "🎩",
-            "✨",
-            "📜",
-            "❓"
-          ]
         }
       ]
     },
@@ -555,29 +533,7 @@
             "😓"
           ]
         },
-        {
-          "nombre": "Boi",
-          "pelicula": "High School Musical 2",
-          "peliculas": [
-            "High School Musical 2",
-            "High School Musical 3: Senior Year"
-          ],
-          "rol": "Secundario",
-          "estatus": "Mascota",
-          "especialidad": "Compañía",
-          "género": "Masculino",
-          "color_pelo": "Blanco y marrón",
-          "altura": "Muy baja",
-          "equipo": "Familia Evans",
-          "ocupacion": "Mascota de Sharpay",
-          "emojis": [
-            "🐶",
-            "💖",
-            "👜",
-            "✨",
-            "🏨"
-          ]
-        },
+
         {
           "nombre": "Jackie",
           "pelicula": "High School Musical 2",
@@ -672,28 +628,6 @@
           ]
         },
         {
-          "nombre": "Jimmie Zara",
-          "pelicula": "High School Musical 3: Senior Year",
-          "peliculas": [
-            "High School Musical 3: Senior Year"
-          ],
-          "rol": "Secundario",
-          "estatus": "Estudiante",
-          "especialidad": "Baloncesto",
-          "género": "Masculino",
-          "color_pelo": "Castaño oscuro",
-          "altura": "Alta",
-          "equipo": "Wildcats",
-          "ocupacion": "Estudiante y jugador de baloncesto",
-          "emojis": [
-            "🏀",
-            "🚀",
-            "🐯",
-            "🧑‍🎓",
-            "😎"
-          ]
-        },
-        {
           "nombre": "Donnie Dion",
           "pelicula": "High School Musical 3: Senior Year",
           "peliculas": [
@@ -713,50 +647,6 @@
             "📣",
             "🤝",
             "😄"
-          ]
-        },
-        {
-          "nombre": "Charlie Danforth",
-          "pelicula": "High School Musical 3: Senior Year",
-          "peliculas": [
-            "High School Musical 3: Senior Year"
-          ],
-          "rol": "Secundario",
-          "estatus": "Familiar",
-          "especialidad": "Apoyo familiar",
-          "género": "Masculino",
-          "color_pelo": "Desconocido",
-          "altura": "Alta",
-          "equipo": "Familia Danforth",
-          "ocupacion": "Padre de Chad",
-          "emojis": [
-            "👨",
-            "🏠",
-            "🏀",
-            "👨‍👦",
-            "🤝"
-          ]
-        },
-        {
-          "nombre": "Mrs. Danforth",
-          "pelicula": "High School Musical 3: Senior Year",
-          "peliculas": [
-            "High School Musical 3: Senior Year"
-          ],
-          "rol": "Secundario",
-          "estatus": "Familiar",
-          "especialidad": "Apoyo familiar",
-          "género": "Femenino",
-          "color_pelo": "Desconocido",
-          "altura": "Media",
-          "equipo": "Familia Danforth",
-          "ocupacion": "Madre de Chad",
-          "emojis": [
-            "👩",
-            "🏠",
-            "🏀",
-            "👨‍👩‍👦",
-            "💛"
           ]
         }
       ]
