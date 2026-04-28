@@ -85,6 +85,7 @@ const MODE_SEQUENCE: { id: ViewType; name: string; icon: string | React.ReactNod
 ];
 
 export default function App() {
+  const [gameDate, setGameDate] = useState(() => getGameDateString());
   const [view, setView] = useState<ViewType>(() => {
     if (typeof window === 'undefined') return 'home';
     const hash = window.location.hash.replace('#', '') as ViewType;
@@ -118,10 +119,10 @@ export default function App() {
   const characters = useMemo(() => normalizeCharacters(dataset), [dataset]);
   const melodies = rawMelodies as DisneyMelody[];
 
-  const classicSecret = useMemo(() => getDailyCharacter(characters), [characters]);
-  const emojiSecret = useMemo(() => getDailyEmojiCharacter(characters), [characters]);
-  const silhouetteSecret = useMemo(() => getDailySilhouetteCharacter(characters), [characters]);
-  const songSecret = useMemo(() => getDailySong(melodies), [melodies]);
+  const classicSecret = useMemo(() => getDailyCharacter(characters), [characters, gameDate]);
+  const emojiSecret = useMemo(() => getDailyEmojiCharacter(characters), [characters, gameDate]);
+  const silhouetteSecret = useMemo(() => getDailySilhouetteCharacter(characters), [characters, gameDate]);
+  const songSecret = useMemo(() => getDailySong(melodies), [melodies, gameDate]);
 
   const [classicGuesses, setClassicGuesses] = useState<DisneyCharacter[]>(() => loadStoredGuesses(characters, CLASSIC_STORAGE_KEY));
   const [emojiGuesses, setEmojiGuesses] = useState<DisneyCharacter[]>(() => loadStoredGuesses(characters, EMOJI_STORAGE_KEY));
@@ -159,6 +160,48 @@ export default function App() {
   });
   const [isRankingOpen, setIsRankingOpen] = useState(false);
 
+  useEffect(() => {
+    const refreshDate = () => {
+      const currentDate = getGameDateString();
+      setGameDate((prevDate) => (prevDate === currentDate ? prevDate : currentDate));
+    };
+
+    const timer = window.setInterval(refreshDate, 60_000);
+    window.addEventListener('focus', refreshDate);
+    document.addEventListener('visibilitychange', refreshDate);
+
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener('focus', refreshDate);
+      document.removeEventListener('visibilitychange', refreshDate);
+    };
+  }, []);
+
+  useEffect(() => {
+    setClassicGuesses(loadStoredGuesses(characters, CLASSIC_STORAGE_KEY));
+    setEmojiGuesses(loadStoredGuesses(characters, EMOJI_STORAGE_KEY));
+    setSilhouetteGuesses(loadStoredGuesses(characters, SILHOUETTE_STORAGE_KEY));
+
+    const nextSongState = loadStoredSongState();
+    setSongGuessedIds(nextSongState.guessedSongIds);
+    setSongHasWon(nextSongState.hasWon);
+    setSongHintRevealed(false);
+    setHintRevealed(false);
+    setStatus('');
+
+    const rawScores = localStorage.getItem(SCORES_STORAGE_KEY);
+    if (!rawScores) {
+      setDailyScores({});
+      return;
+    }
+    try {
+      const parsed = JSON.parse(rawScores);
+      setDailyScores(parsed.date === gameDate ? parsed.scores || {} : {});
+    } catch {
+      setDailyScores({});
+    }
+  }, [characters, gameDate]);
+
   const isEmojiMode = view === 'emoji';
   const isSilhouetteMode = view === 'silhouette';
   const isSongMode = view === 'song';
@@ -179,43 +222,43 @@ export default function App() {
   // Sync Classic Guesses to Storage
   useEffect(() => {
     localStorage.setItem(CLASSIC_STORAGE_KEY, JSON.stringify({
-      date: getGameDateString(),
+      date: gameDate,
       guessIds: classicGuesses.map((g) => g.id),
     }));
-  }, [classicGuesses]);
+  }, [classicGuesses, gameDate]);
 
   // Sync Emoji Guesses to Storage
   useEffect(() => {
     localStorage.setItem(EMOJI_STORAGE_KEY, JSON.stringify({
-      date: getGameDateString(),
+      date: gameDate,
       guessIds: emojiGuesses.map((g) => g.id),
     }));
-  }, [emojiGuesses]);
+  }, [emojiGuesses, gameDate]);
 
   // Sync Silhouette Guesses to Storage
   useEffect(() => {
     localStorage.setItem(SILHOUETTE_STORAGE_KEY, JSON.stringify({
-      date: getGameDateString(),
+      date: gameDate,
       guessIds: silhouetteGuesses.map((g) => g.id),
     }));
-  }, [silhouetteGuesses]);
+  }, [silhouetteGuesses, gameDate]);
 
   // Sync Song state to Storage
   useEffect(() => {
     localStorage.setItem(SONG_STORAGE_KEY, JSON.stringify({
-      date: getGameDateString(),
+      date: gameDate,
       guessedSongIds: songGuessedIds,
       hasWon: songHasWon,
     }));
-  }, [songGuessedIds, songHasWon]);
+  }, [songGuessedIds, songHasWon, gameDate]);
 
   // Sync Scores to Storage
   useEffect(() => {
     localStorage.setItem(SCORES_STORAGE_KEY, JSON.stringify({
-      date: getGameDateString(),
+      date: gameDate,
       scores: dailyScores,
     }));
-  }, [dailyScores]);
+  }, [dailyScores, gameDate]);
 
   // Sync Username
   useEffect(() => {

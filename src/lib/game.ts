@@ -73,11 +73,11 @@ function stateForMatch(isExact: boolean): TileState {
 }
 
 const heightOrder: Record<string, number> = {
-  'Muy baja': 0,
-  'Baja': 1,
-  'Media': 2,
-  'Alta': 3,
-  'Desconocida': 4,
+  'Very short': 0,
+  'Short': 1,
+  'Medium': 2,
+  'Tall': 3,
+  'Unknown': 4,
 };
 
 function heightState(guess: string, secret: string): TileState {
