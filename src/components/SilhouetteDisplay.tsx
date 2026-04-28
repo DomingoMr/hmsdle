@@ -10,14 +10,14 @@ interface SilhouetteDisplayProps {
 export function SilhouetteDisplay({ secret, guesses, hasWon }: SilhouetteDisplayProps) {
   const attempts = guesses.length;
 
-  // Initial: blur(20px) grayscale(100%) brightness(0.5)
+  // Initial distortion softened for better recognizability
   // Max attempts for progression: 5
   const maxProgression = 5;
   const progress = Math.min(attempts, maxProgression);
 
-  const blurValue = hasWon ? 0 : Math.max(20 - progress * 4, 0);
-  const grayscaleValue = hasWon ? 0 : Math.max(100 - progress * 20, 0);
-  const brightnessValue = hasWon ? 1 : 0.5 + (progress * 0.1);
+  const blurValue = hasWon ? 0 : Math.max(11 - progress * 2.2, 0);
+  const grayscaleValue = hasWon ? 0 : Math.max(65 - progress * 13, 0);
+  const brightnessValue = hasWon ? 1 : 0.72 + (progress * 0.056);
 
   const filterString = `blur(${blurValue}px) grayscale(${grayscaleValue}%) brightness(${brightnessValue})`;
 
@@ -33,7 +33,7 @@ export function SilhouetteDisplay({ secret, guesses, hasWon }: SilhouetteDisplay
         transition={{ duration: 0.5 }}
       >
         <img
-          src={`/silhouette/${secret.silhouettePath}`}
+          src={`/silhouettes/${secret.silhouettePath}`}
           alt="Character silhouette"
           className="silhouette-img"
           style={{ filter: filterString }}

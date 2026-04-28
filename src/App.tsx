@@ -274,6 +274,33 @@ export default function App() {
     return 'Classic';
   };
 
+  const characterHint = useMemo(() => {
+    const checks: Array<{ label: string; solved: boolean; value: string }> = [
+      { label: 'Role', solved: guesses.some((g) => g.role === secret.role), value: secret.role },
+      { label: 'Status', solved: guesses.some((g) => g.status === secret.status), value: secret.status },
+      { label: 'Gender', solved: guesses.some((g) => g.gender === secret.gender), value: secret.gender },
+      { label: 'Team', solved: guesses.some((g) => g.team === secret.team), value: secret.team },
+      { label: 'Height', solved: guesses.some((g) => g.height === secret.height), value: secret.height },
+      {
+        label: 'Movies',
+        solved: guesses.some((g) => g.movies.length === secret.movies.length),
+        value: `${secret.movies.length}`,
+      },
+    ];
+    const pending = checks.find((item) => !item.solved);
+    if (pending) return pending;
+    return { label: 'Specialty', solved: false, value: secret.specialty };
+  }, [guesses, secret]);
+
+  const songHint = useMemo(() => {
+    const title = songSecret.metadata.titles.en_US.trim().toLowerCase();
+    const clues = songSecret.gameplay?.text_clues ?? [];
+    const masked = clues.find((clue) => clue.trim().toLowerCase() !== title && clue.includes('_'));
+    if (masked) return masked;
+    const nonTitle = clues.find((clue) => clue.trim().toLowerCase() !== title);
+    return nonTitle ?? clues[0] ?? 'No clue available.';
+  }, [songSecret]);
+
   return (
     <div className="page-shell">
       <div className="page-overlay" aria-hidden="true" />
@@ -468,8 +495,8 @@ export default function App() {
                 >
                   <button className="hint-modal-close" onClick={() => setHintRevealed(false)} aria-label="Close hint">&times;</button>
                   <h3 className="hint-modal-title">✨ Magical Hint ✨</h3>
-                  <p className="hint-modal-subtitle">The character appears in:</p>
-                  <div className="hint-modal-movie">{secret.movie}</div>
+                  <p className="hint-modal-subtitle">Unsolved character trait:</p>
+                  <div className="hint-modal-movie">{characterHint.label}: {characterHint.value}</div>
                 </motion.div>
               </motion.div>
             )}
@@ -491,8 +518,8 @@ export default function App() {
                 >
                   <button className="hint-modal-close" onClick={() => setSongHintRevealed(false)} aria-label="Close hint">&times;</button>
                   <h3 className="hint-modal-title">✨ Magical Hint ✨</h3>
-                  <p className="hint-modal-subtitle">This song belongs to:</p>
-                  <div className="hint-modal-movie">{songSecret.metadata.movies.en_US}</div>
+                  <p className="hint-modal-subtitle">Song fragment:</p>
+                  <div className="hint-modal-movie">{songHint}</div>
                 </motion.div>
               </motion.div>
             )}
