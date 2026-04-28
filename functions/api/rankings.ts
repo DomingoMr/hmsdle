@@ -1,7 +1,8 @@
 /// <reference types="@cloudflare/workers-types" />
 
 export interface Env {
-  RANKINGS: KVNamespace;
+  RANKINGS?: KVNamespace;
+  HSM_RANKINGS?: KVNamespace;
 }
 
 export type RankingEntry = {
@@ -9,6 +10,10 @@ export type RankingEntry = {
   score: number;
   playerId: string;
 };
+
+function getRankingsKV(env: Env): KVNamespace | undefined {
+  return env.HSM_RANKINGS ?? env.RANKINGS;
+}
 
 function parseDateString(dateStr: string): Date {
   const [year, month, day] = dateStr.split('-').map(Number);
@@ -64,9 +69,10 @@ function mergeRankingsByTotalScore(rankingsByDate: RankingEntry[][]): RankingEnt
 export const onRequestGet: PagesFunction<Env> = async (context) => {
   console.log("Starting GET request", context.request.url);
   try {
-    if (!context.env || !context.env.RANKINGS) {
+    const rankingsKV = getRankingsKV(context.env);
+    if (!context.env || !rankingsKV) {
       console.error("KV Binding missing in GET!");
-      return Response.json({ error: 'KV Binding RANKINGS is undefined in this environment' }, { status: 500 });
+      return Response.json({ error: 'KV Binding HSM_RANKINGS (or RANKINGS) is undefined in this environment' }, { status: 500 });
     }
 
     const url = new URL(context.request.url);
@@ -82,7 +88,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
       const key = `ranking:${date}:${mode}`;
       console.log("Fetching key:", key);
 
-      const data = await context.env.RANKINGS.get(key);
+      const data = await rankingsKV.get(key);
 
       if (!data) {
         console.log("No data found, returning empty array.");
@@ -99,7 +105,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     const dates = getPeriodDates(date, period);
     const keys = dates.map((d) => `ranking:${d}:${mode}`);
     console.log(`Fetching ${keys.length} keys for ${period} ranking`);
-    const dataByDate = await Promise.all(keys.map((key) => context.env.RANKINGS.get(key)));
+    const dataByDate = await Promise.all(keys.map((key) => rankingsKV.get(key)));
     const parsedRankings = dataByDate
       .filter((data): data is string => !!data)
       .map((data) => JSON.parse(data) as RankingEntry[]);
@@ -114,9 +120,10 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
 export const onRequestPost: PagesFunction<Env> = async (context) => {
   console.log("Starting POST request");
   try {
-    if (!context.env || !context.env.RANKINGS) {
+    const rankingsKV = getRankingsKV(context.env);
+    if (!context.env || !rankingsKV) {
       console.error("KV Binding missing in POST!");
-      return Response.json({ error: 'KV Binding RANKINGS is undefined in this environment' }, { status: 500 });
+      return Response.json({ error: 'KV Binding HSM_RANKINGS (or RANKINGS) is undefined in this environment' }, { status: 500 });
     }
 
     const body = await context.request.json<{
@@ -137,7 +144,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
     console.log("Saving to key:", key);
 
     // Get existing rankings
-    const existingData = await context.env.RANKINGS.get(key);
+    const existingData = await rankingsKV.get(key);
     let rankings: RankingEntry[] = existingData ? JSON.parse(existingData) : [];
 
     // Find if user already exists
@@ -163,7 +170,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
     rankings = rankings.slice(0, 100);
 
     // Save back to KV
-    await context.env.RANKINGS.put(key, JSON.stringify(rankings));
+    await rankingsKV.put(key, JSON.stringify(rankings));
     console.log("Saved successfully!");
 
     return Response.json(rankings);
