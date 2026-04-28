@@ -21,7 +21,7 @@ export function GuessBoard({ guesses, secret }: GuessBoardProps) {
         ))}
       </div>
 
-      <AnimatePresence initial={false}>
+      <AnimatePresence>
         {[...guesses].reverse().map((guess, guessIndex) => {
           const tiles = createTileComparisons(guess, secret);
           const isWinningRow = guess.id === secret.id;
